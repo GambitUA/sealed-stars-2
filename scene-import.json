@@ -1,0 +1,41 @@
+{
+  "name": "Sealed Stars | Rebel Operations Desk",
+  "width": 1920,
+  "height": 1080,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 1,
+    "units": ""
+  },
+  "tokenVision": false,
+  "backgroundColor": "#10181c",
+  "navigation": true,
+  "navName": "Sealed Stars",
+  "active": false,
+  "ownership": {
+    "default": 2
+  },
+  "thumb": "modules/sealed-stars/assets/thumb.webp",
+  "levels": [
+    {
+      "_id": "SealedStarsLvl01",
+      "name": "Operations Desk",
+      "elevation": {
+        "bottom": 0,
+        "top": 100
+      },
+      "background": {
+        "src": "modules/sealed-stars/assets/console.webp"
+      }
+    }
+  ],
+  "initialLevel": "SealedStarsLvl01",
+  "flags": {
+    "sealed-stars": {
+      "desk": true,
+      "links": {}
+    }
+  }
+}
