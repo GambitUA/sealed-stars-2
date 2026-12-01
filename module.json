@@ -1,10 +1,22 @@
+
 {
   "id": "sealed-stars",
   "title": "Sealed Stars | Rebel Operations Desk",
-  "description": "An interactive, original Age of Rebellion campaign landing scene with four personnel cards, a rotating starship hologram and editable campaign journals. Designed for Foundry VTT 14.",
+  "description": "Star Wars Age of Rebellion interactive campaign landing page.",
   "version": "1.0.0",
-  "compatibility": {"minimum": "14", "maximum": "14"},
-  "authors": [{"name":"Sealed Stars campaign — generated with ChatGPT"}],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Sealed Stars"
+    }
+  ],
   "esmodules": ["scripts/main.mjs"],
-  "styles": ["styles/desk.css"]
+  "styles": ["styles/desk.css"],
+  "url": "https://github.com/GambitUA/sealed-stars-2",
+  "manifest": "https://raw.githubusercontent.com/GambitUA/sealed-stars-2/main/module.json",
+  "download": "https://github.com/GambitUA/sealed-stars-2/archive/refs/heads/main.zip"
 }
